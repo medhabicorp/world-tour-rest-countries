@@ -1,0 +1,56 @@
+/* MAIN COUNTRIES GRID */
+.countries-grid {
+  width: 90%;
+  margin: 0 auto;
+  border: 4px solid #4f46e5;
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .countries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .countries-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* VISITED LIST */
+.visited-container {
+  width: 90%;
+  margin: 20px auto;
+  border: 4px solid #4f46e5;
+  padding: 15px;
+}
+
+/* FLAGS LIST */
+.flags-container {
+  width: 90%;
+  margin: 20px auto;
+  border: 4px solid #4f46e5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+}
+
+.flags-container img {
+  width: 120px;
+}
+
+.load-more-btn {
+  padding: 10px 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 20px auto;
+  display: block;
+}
